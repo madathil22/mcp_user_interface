@@ -39,9 +39,13 @@
     }
   },
 
-  "forwardPorts": [5173],
+  "forwardPorts": [1455,5173],
 
   "portsAttributes": {
+    "1455": {
+      "label": "Codex OAuth Callback",
+      "onAutoForward": "openBrowser"
+    },
     "5173": {
       "label": "Vite Dev Server",
       "onAutoForward": "notify"
